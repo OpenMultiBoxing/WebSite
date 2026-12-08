@@ -61,6 +61,7 @@ Recap of the main features:
    - For applications that do not support mouse events through PostMessage, uncheck "Mouse broadcast: message mode" in the Options menu.
 - **Key broadcasting** when turned on, with exclusions (e.g W A S D for movement from main window)
    - Skip some windows (e.g. 4 and 5) from key and mouse broadcasting: check "Skip" and pick them in its dropdown, toggle with Ctrl-Shift-E.
+   - Broadcast delay: the other windows get the keys and mouse clicks a little later, each at its own random time, so they don't all act at the exact same moment. Set a hotkey for "Broadcast delay toggle" in File > "Hotkeys..." to turn it on and off (see the [help](https://OpenMultiBoxing.org/help)).
    - **Rotate** (v11.3.0+): hold Right Shift and press a key several times to send it to one window after another (a.k.a. round robin), e.g. to take turns with a stun. Also Rotate hotkeys and a Rotate bar (File > "Hotkeys..."). See the [help](https://OpenMultiBoxing.org/help#rotate).
    - Some applications/games do not accept PostMessage as a way to get input keys and you need to use OMB 5.2.7 with RoundRobin instead.
 - **Key remap** you can change which key code is sent to the other windows.
